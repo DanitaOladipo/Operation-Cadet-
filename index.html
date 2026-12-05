@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Operation Cadet</title>
+  <meta name="theme-color" content="#10294d" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="app-shell">
+    <header class="topbar">
+      <button class="brand" id="brand-button" aria-label="Go to base camp">
+        <span class="brand-mark" aria-hidden="true">OC</span>
+        <span>
+          <strong>Operation Cadet</strong>
+          <small>Training Base</small>
+        </span>
+      </button>
+      <div class="score-pill" aria-live="polite">
+        <span aria-hidden="true">★</span>
+        <strong id="total-score">0</strong>
+        <span>points</span>
+      </div>
+    </header>
+
+    <section id="menu-view" class="view">
+      <div class="welcome">
+        <p class="eyebrow">Recruit briefing</p>
+        <h1>Where will you <span>serve and explore?</span></h1>
+        <p>Choose a cadet unit, complete a set of training challenges, and earn your badge.</p>
+      </div>
+
+      <div class="branch-grid" aria-label="Choose a cadet branch">
+        <button class="branch-card army" data-branch="army">
+          <span class="branch-icon" aria-hidden="true">▲</span>
+          <span class="branch-copy">
+            <small>Field skills</small>
+            <strong>Army Cadets</strong>
+            <span>Navigation • teamwork • outdoor adventure</span>
+          </span>
+          <span class="card-arrow" aria-hidden="true">→</span>
+        </button>
+        <button class="branch-card navy" data-branch="navy">
+          <span class="branch-icon" aria-hidden="true">⚓</span>
+          <span class="branch-copy">
+            <small>At sea</small>
+            <strong>Navy Cadets</strong>
+            <span>Navigation • seamanship • discipline</span>
+          </span>
+          <span class="card-arrow" aria-hidden="true">→</span>
+        </button>
+        <button class="branch-card air" data-branch="air">
+          <span class="branch-icon" aria-hidden="true">✈</span>
+          <span class="branch-copy">
+            <small>In the sky</small>
+            <strong>Air Cadets</strong>
+            <span>Aviation • science • flight simulation</span>
+          </span>
+          <span class="card-arrow" aria-hidden="true">→</span>
+        </button>
+        <button class="branch-card sea" data-branch="sea">
+          <span class="branch-icon" aria-hidden="true">⚑</span>
+          <span class="branch-copy">
+            <small>On the water</small>
+            <strong>Sea Cadets</strong>
+            <span>Boating • water safety • ship skills</span>
+          </span>
+          <span class="card-arrow" aria-hidden="true">→</span>
+        </button>
+      </div>
+
+      <section class="badge-section" aria-labelledby="badges-heading">
+        <div>
+          <p class="eyebrow">Medal cabinet</p>
+          <h2 id="badges-heading">Your badges</h2>
+        </div>
+        <div id="badge-rack" class="badge-rack" aria-live="polite"></div>
+      </section>
+    </section>
+
+    <section id="game-view" class="view hidden" aria-labelledby="mission-title">
+      <div class="mission-layout">
+        <aside class="mission-sidebar">
+          <p class="eyebrow" id="mission-kicker">Training mission</p>
+          <h2 id="mission-title">Mission</h2>
+          <p id="mission-description"></p>
+          <div class="progress-block">
+            <div class="progress-label">
+              <span>Progress</span>
+              <strong id="progress-text">1 / 5</strong>
+            </div>
+            <div class="progress-track"><div id="progress-bar"></div></div>
+          </div>
+          <button id="exit-button" class="text-button">← Back to base camp</button>
+        </aside>
+
+        <section class="challenge-card">
+          <div class="challenge-top">
+            <span id="challenge-number">Challenge 1</span>
+            <span id="challenge-points">+20 points</span>
+          </div>
+          <h3 id="question-text"></h3>
+          <div id="answer-list" class="answer-list"></div>
+          <div id="feedback" class="feedback hidden" aria-live="polite"></div>
+          <button id="next-button" class="next-button hidden">Next challenge <span aria-hidden="true">→</span></button>
+        </section>
+      </div>
+    </section>
+
+    <section id="complete-view" class="view hidden" aria-labelledby="complete-title">
+      <div class="complete-card">
+        <div id="complete-emblem" class="complete-emblem" aria-hidden="true">★</div>
+        <p class="eyebrow">Mission complete</p>
+        <h1 id="complete-title">Badge earned!</h1>
+        <p id="complete-text"></p>
+        <div class="complete-score">
+          <span id="complete-score">0</span>
+          <small>points earned</small>
+        </div>
+        <button id="complete-button" class="next-button">Return to base camp <span aria-hidden="true">→</span></button>
+      </div>
+    </section>
+  </main>
+
+  <div id="toast" class="toast hidden" role="status"></div>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
+    </div>
+  </div>
+
+  <!-- Active Game HUD -->
+  <div id="hud" class="hidden">
+    <div class="hud-top">
+      <div>
+        <h2 id="mission-title">Mission</h2>
+        <p id="mission-instructions">Controls</p>
+      </div>
+      <div class="hud-stats">
+        <span id="score-display">Score: 0 / 5</span>
+        <button id="btn-back">Base Camp Menu</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Mission Complete Banner -->
+  <div id="win-banner" class="hidden">
+    <h2 id="win-title">Badge Unlocked!</h2>
+    <p id="win-text">Great job, Cadet!</p>
+    <button id="btn-win-menu">Return to Base Camp</button>
+  </div>
+
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>
