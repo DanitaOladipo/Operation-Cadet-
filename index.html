@@ -3,8 +3,9 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Operation Cadet</title>
-  <meta name="theme-color" content="#10294d" />
+  <meta name="theme-color" content="#111a24" />
+  <meta name="description" content="Create your cadet and explore four services through history and interactive training missions." />
+  <title>Operation Cadet — Field Training</title>
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
@@ -12,94 +13,160 @@
     <header class="topbar">
       <button class="brand" id="brand-button" aria-label="Go to base camp">
         <span class="brand-mark" aria-hidden="true">OC</span>
-        <span>
-          <strong>Operation Cadet</strong>
-          <small>Training Base</small>
-        </span>
+        <span><strong>OPERATION CADET</strong><small>FIELD TRAINING SIMULATOR</small></span>
       </button>
-      <div class="score-pill" aria-live="polite">
-        <span aria-hidden="true">★</span>
-        <strong id="total-score">0</strong>
-        <span>points</span>
+      <div class="topbar-right">
+        <span class="campaign-label"><span class="status-dot"></span> CAMPAIGN IN PROGRESS</span>
+        <div class="score-pill" aria-live="polite"><span aria-hidden="true">★</span><strong id="total-score">0</strong><span>XP</span></div>
       </div>
     </header>
 
     <section id="menu-view" class="view">
-      <div class="welcome">
-        <p class="eyebrow">Recruit briefing</p>
-        <h1>Where will you <span>serve and explore?</span></h1>
-        <p>Choose a cadet unit, complete a set of training challenges, and earn your badge.</p>
-      </div>
-
-      <div class="branch-grid" aria-label="Choose a cadet branch">
-        <button class="branch-card army" data-branch="army">
-          <span class="branch-icon" aria-hidden="true">▲</span>
-          <span class="branch-copy">
-            <small>Field skills</small>
-            <strong>Army Cadets</strong>
-            <span>Navigation • teamwork • outdoor adventure</span>
-          </span>
-          <span class="card-arrow" aria-hidden="true">→</span>
-        </button>
-        <button class="branch-card navy" data-branch="navy">
-          <span class="branch-icon" aria-hidden="true">⚓</span>
-          <span class="branch-copy">
-            <small>At sea</small>
-            <strong>Navy Cadets</strong>
-            <span>Navigation • seamanship • discipline</span>
-          </span>
-          <span class="card-arrow" aria-hidden="true">→</span>
-        </button>
-        <button class="branch-card air" data-branch="air">
-          <span class="branch-icon" aria-hidden="true">✈</span>
-          <span class="branch-copy">
-            <small>In the sky</small>
-            <strong>Air Cadets</strong>
-            <span>Aviation • science • flight simulation</span>
-          </span>
-          <span class="card-arrow" aria-hidden="true">→</span>
-        </button>
-        <button class="branch-card sea" data-branch="sea">
-          <span class="branch-icon" aria-hidden="true">⚑</span>
-          <span class="branch-copy">
-            <small>On the water</small>
-            <strong>Sea Cadets</strong>
-            <span>Boating • water safety • ship skills</span>
-          </span>
-          <span class="card-arrow" aria-hidden="true">→</span>
-        </button>
-      </div>
-
-      <section class="badge-section" aria-labelledby="badges-heading">
-        <div>
-          <p class="eyebrow">Medal cabinet</p>
-          <h2 id="badges-heading">Your badges</h2>
+      <section class="briefing-hero">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="eyebrow-line"></span> YOUR STORY STARTS HERE</p>
+          <h1>One recruit.<br /><span>Four paths.</span></h1>
+          <p>Discover the people, history, and skills behind each cadet service. Complete every field mission to earn your place.</p>
+          <a class="scroll-link" href="#campaign"><span aria-hidden="true">↓</span> EXPLORE THE CAMPAIGN</a>
         </div>
-        <div id="badge-rack" class="badge-rack" aria-live="polite"></div>
+
+        <section class="character-card" aria-labelledby="character-heading">
+          <div class="character-card-top">
+            <div><p class="eyebrow">RECRUIT PROFILE</p><h2 id="character-heading">Build your cadet</h2></div>
+            <span class="profile-index">PROFILE 01</span>
+          </div>
+          <div class="character-stage">
+            <div class="stage-grid" aria-hidden="true"></div>
+            <div class="character-aura" aria-hidden="true"></div>
+            <svg class="cadet-avatar" viewBox="0 0 260 360" role="img" aria-label="Your customizable cadet character">
+              <defs>
+                <linearGradient id="uniform" x1="0" y1="0" x2="1" y2="1"><stop id="uniform-light" offset="0" stop-color="#65735c"/><stop id="uniform-shadow" offset="1" stop-color="#303d34"/></linearGradient>
+                <linearGradient id="face" x1="0" y1="0" x2="1" y2="1"><stop id="face-light" offset="0" stop-color="#e4b391"/><stop id="face-shadow" offset="1" stop-color="#b9785e"/></linearGradient>
+                <linearGradient id="hair" x1="0" y1="0" x2="1" y2="1"><stop id="hair-light" offset="0" stop-color="#51413a"/><stop id="hair-shadow" offset="1" stop-color="#251f1c"/></linearGradient>
+                <linearGradient id="shadow" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#101820" stop-opacity="0"/><stop offset="1" stop-color="#101820" stop-opacity=".6"/></linearGradient>
+                <filter id="soft-shadow" x="-30%" y="-30%" width="160%" height="170%"><feGaussianBlur stdDeviation="9"/></filter>
+              </defs>
+              <ellipse cx="130" cy="339" rx="76" ry="13" fill="#05090d" opacity=".55" filter="url(#soft-shadow)"/>
+              <path d="M66 348c3-66 16-105 48-121h32c33 16 46 55 49 121z" fill="url(#uniform)"/>
+              <path d="M111 221h38l14 43-33 30-33-30z" fill="#c18a6a"/>
+              <path d="M91 240l39 43 39-43 20 24-23 84H93l-23-84z" fill="url(#uniform)"/>
+              <path d="M110 245l20 30 20-30 10 15-30 34-30-34z" fill="#d0d1bf"/>
+              <path d="M105 157c0-34 11-56 26-56s26 22 26 56v43c-1 25-13 39-26 39s-25-14-26-39z" fill="url(#face)"/>
+              <path d="M104 154c-8-35 4-71 28-73 28-2 39 28 31 69l-8-13-3-25c-13 11-27 14-44 12l-2 25z" fill="url(#hair)"/>
+              <path d="M106 151c-5 5-6 15 0 20m51-20c5 5 6 15 0 20" fill="none" stroke="#a76b55" stroke-width="4" stroke-linecap="round"/>
+              <path d="M115 162h9m14 0h9" fill="none" stroke="#47352f" stroke-width="3" stroke-linecap="round"/>
+              <path d="M122 187c5 4 11 4 16 0" fill="none" stroke="#814c43" stroke-width="3" stroke-linecap="round"/>
+              <path d="M91 272l17 8-7 61H72zm78 0-17 8 7 61h29z" fill="url(#uniform)"/>
+              <path d="M95 277l13 6-4 9-14-6zm70 0-13 6 4 9 14-6z" fill="#c4b987"/>
+              <path d="M75 328h28l-2 20H64c0-8 3-14 11-20zm82 0h28c8 6 11 12 11 20h-37z" fill="#232a29"/>
+              <path d="M66 318c34 20 94 20 128 0l-4 32H70z" fill="url(#shadow)"/>
+              <circle cx="130" cy="304" r="7" fill="#c8b46c"/>
+              <path d="M130 299v10m-5-5h10" stroke="#3d493e" stroke-width="2"/>
+            </svg>
+            <div class="character-caption"><span class="status-dot"></span><span id="character-callsign">RECRUIT • READY FOR ASSIGNMENT</span></div>
+          </div>
+          <div class="character-controls">
+            <label class="callsign-label" for="callsign">CALLSIGN</label>
+            <input id="callsign" maxlength="16" autocomplete="off" placeholder="Enter your callsign" />
+            <div class="customize-row">
+              <fieldset class="customize-option">
+                <legend>SKIN TONE</legend>
+                <div class="swatch-list" role="group" aria-label="Choose skin tone">
+                  <button class="swatch skin-sun" data-customize="skin" data-value="sun" aria-label="Warm skin tone" aria-pressed="true"></button>
+                  <button class="swatch skin-olive" data-customize="skin" data-value="olive" aria-label="Olive skin tone" aria-pressed="false"></button>
+                  <button class="swatch skin-deep" data-customize="skin" data-value="deep" aria-label="Deep skin tone" aria-pressed="false"></button>
+                </div>
+              </fieldset>
+              <fieldset class="customize-option">
+                <legend>HAIR</legend>
+                <div class="swatch-list" role="group" aria-label="Choose hair color">
+                  <button class="swatch hair-dark" data-customize="hair" data-value="dark" aria-label="Dark hair" aria-pressed="true"></button>
+                  <button class="swatch hair-brown" data-customize="hair" data-value="brown" aria-label="Brown hair" aria-pressed="false"></button>
+                  <button class="swatch hair-light" data-customize="hair" data-value="light" aria-label="Light hair" aria-pressed="false"></button>
+                </div>
+              </fieldset>
+            </div>
+            <fieldset class="customize-option uniform-option">
+              <legend>UNIFORM COLOR</legend>
+              <div class="swatch-list" role="group" aria-label="Choose uniform color">
+                <button class="swatch uniform-field" data-customize="uniform" data-value="field" aria-label="Field green uniform" aria-pressed="true"></button>
+                <button class="swatch uniform-navy" data-customize="uniform" data-value="navy" aria-label="Navy blue uniform" aria-pressed="false"></button>
+                <button class="swatch uniform-sky" data-customize="uniform" data-value="sky" aria-label="Air blue uniform" aria-pressed="false"></button>
+                <button class="swatch uniform-sea" data-customize="uniform" data-value="sea" aria-label="Sea teal uniform" aria-pressed="false"></button>
+              </div>
+            </fieldset>
+          </div>
+        </section>
       </section>
+
+      <section id="campaign" class="campaign-section" aria-labelledby="campaign-heading">
+        <div class="section-heading">
+          <div><p class="eyebrow"><span class="eyebrow-line"></span> THE CADET JOURNEY</p><h2 id="campaign-heading">Choose your next posting</h2></div>
+          <p class="section-note">Complete each mission to unlock the next service.</p>
+        </div>
+        <div id="campaign-progress" class="campaign-progress" aria-live="polite"></div>
+        <div class="branch-grid" aria-label="Cadet campaign missions">
+          <button class="branch-card army" data-branch="army">
+            <span class="branch-index">01</span><span class="branch-icon" aria-hidden="true">▲</span>
+            <span class="branch-copy"><small>LAND • FIELDCRAFT</small><strong>Army Cadets</strong><span>Navigation, teamwork &amp; outdoor skills</span></span>
+            <span class="card-arrow" aria-hidden="true">↗</span><span class="branch-state"></span>
+          </button>
+          <button class="branch-card navy" data-branch="navy">
+            <span class="branch-index">02</span><span class="branch-icon" aria-hidden="true">⚓</span>
+            <span class="branch-copy"><small>SEA • SEAMANSHIP</small><strong>Navy Cadets</strong><span>Maritime history, charts &amp; life at sea</span></span>
+            <span class="card-arrow" aria-hidden="true">↗</span><span class="branch-state"></span>
+          </button>
+          <button class="branch-card air" data-branch="air">
+            <span class="branch-index">03</span><span class="branch-icon" aria-hidden="true">✈</span>
+            <span class="branch-copy"><small>AIR • AVIATION</small><strong>Air Cadets</strong><span>Flight, science &amp; the story of the skies</span></span>
+            <span class="card-arrow" aria-hidden="true">↗</span><span class="branch-state"></span>
+          </button>
+          <button class="branch-card sea" data-branch="sea">
+            <span class="branch-index">04</span><span class="branch-icon" aria-hidden="true">⚑</span>
+            <span class="branch-copy"><small>WATER • BOATWORK</small><strong>Sea Cadets</strong><span>Water safety, boating &amp; naval heritage</span></span>
+            <span class="card-arrow" aria-hidden="true">↗</span><span class="branch-state"></span>
+          </button>
+        </div>
+        <section class="badge-section" aria-labelledby="badges-heading">
+          <div><p class="eyebrow">CAREER RECORD</p><h2 id="badges-heading">Earned insignia</h2></div>
+          <div id="badge-rack" class="badge-rack" aria-live="polite"></div>
+        </section>
+      </section>
+    </section>
+
+    <section id="history-view" class="view hidden" aria-labelledby="history-title">
+      <button id="history-back" class="text-button">← Return to campaign</button>
+      <article class="history-card">
+        <div class="history-art" id="history-art">
+          <span class="history-number" id="history-number">01</span>
+          <span class="history-emblem" id="history-emblem" aria-hidden="true"></span>
+          <span class="history-art-caption">SERVICE ARCHIVE • FIELD BRIEF</span>
+        </div>
+        <div class="history-copy">
+          <p class="eyebrow" id="history-kicker">SERVICE HISTORY</p>
+          <h1 id="history-title">Cadet service</h1>
+          <p id="history-period" class="history-period"></p>
+          <p id="history-description" class="history-description"></p>
+          <div class="mission-objective">
+            <span class="objective-icon" aria-hidden="true">◎</span>
+            <div><small>YOUR FIELD OBJECTIVE</small><strong id="history-objective"></strong></div>
+          </div>
+          <button id="start-mission-button" class="next-button">Begin field mission <span aria-hidden="true">→</span></button>
+        </div>
+      </article>
     </section>
 
     <section id="game-view" class="view hidden" aria-labelledby="mission-title">
       <div class="mission-layout">
         <aside class="mission-sidebar">
-          <p class="eyebrow" id="mission-kicker">Training mission</p>
+          <p class="eyebrow" id="mission-kicker">TRAINING MISSION</p>
           <h2 id="mission-title">Mission</h2>
           <p id="mission-description"></p>
-          <div class="progress-block">
-            <div class="progress-label">
-              <span>Progress</span>
-              <strong id="progress-text">1 / 5</strong>
-            </div>
-            <div class="progress-track"><div id="progress-bar"></div></div>
-          </div>
-          <button id="exit-button" class="text-button">← Back to base camp</button>
+          <div class="progress-block"><div class="progress-label"><span>FIELD PROGRESS</span><strong id="progress-text">1 / 5</strong></div><div class="progress-track"><div id="progress-bar"></div></div></div>
+          <button id="exit-button" class="text-button">← Leave mission</button>
         </aside>
-
         <section class="challenge-card">
-          <div class="challenge-top">
-            <span id="challenge-number">Challenge 1</span>
-            <span id="challenge-points">+20 points</span>
-          </div>
+          <div class="challenge-top"><span id="challenge-number">CHALLENGE 1</span><span id="challenge-points">+20 XP</span></div>
           <h3 id="question-text"></h3>
           <div id="answer-list" class="answer-list"></div>
           <div id="feedback" class="feedback hidden" aria-live="polite"></div>
@@ -111,47 +178,16 @@
     <section id="complete-view" class="view hidden" aria-labelledby="complete-title">
       <div class="complete-card">
         <div id="complete-emblem" class="complete-emblem" aria-hidden="true">★</div>
-        <p class="eyebrow">Mission complete</p>
+        <p class="eyebrow">FIELD REPORT • MISSION COMPLETE</p>
         <h1 id="complete-title">Badge earned!</h1>
         <p id="complete-text"></p>
-        <div class="complete-score">
-          <span id="complete-score">0</span>
-          <small>points earned</small>
-        </div>
-        <button id="complete-button" class="next-button">Return to base camp <span aria-hidden="true">→</span></button>
+        <div class="complete-score"><span id="complete-score">0</span><small>XP EARNED</small></div>
+        <p id="unlock-message" class="unlock-message"></p>
+        <button id="complete-button" class="next-button">Continue campaign <span aria-hidden="true">→</span></button>
       </div>
     </section>
   </main>
-
   <div id="toast" class="toast hidden" role="status"></div>
-
   <script src="js/main.js"></script>
-</body>
-</html>
-    </div>
-  </div>
-
-  <!-- Active Game HUD -->
-  <div id="hud" class="hidden">
-    <div class="hud-top">
-      <div>
-        <h2 id="mission-title">Mission</h2>
-        <p id="mission-instructions">Controls</p>
-      </div>
-      <div class="hud-stats">
-        <span id="score-display">Score: 0 / 5</span>
-        <button id="btn-back">Base Camp Menu</button>
-      </div>
-    </div>
-  </div>
-
-  <!-- Mission Complete Banner -->
-  <div id="win-banner" class="hidden">
-    <h2 id="win-title">Badge Unlocked!</h2>
-    <p id="win-text">Great job, Cadet!</p>
-    <button id="btn-win-menu">Return to Base Camp</button>
-  </div>
-
-  <script type="module" src="js/main.js"></script>
 </body>
 </html>
